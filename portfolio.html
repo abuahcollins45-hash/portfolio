@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Card| Frontend Club</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        }
+        body{
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 1.5rem;
+        }
+        /* Portfolio Card-Flexbox Layout */
+        .profile-card{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            background: white;
+            border-radius: 1.5rem;
+            padding: 2rem 2rem 1.75rem;
+            max-width: 360px;
+            width: 100%;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+            /* Smooth transition for hover effects */
+            transform: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        /* Hover Effect #1- Lift the card */
+        .profile-card:hover{
+            transform: translateY(-8px);
+            box-shadow: 0 30px 50px rgba(0, 0, 0, 0.2);
+        }
+        /* Profile-Image */
+        .profile-img{
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            object-fit: hover;
+            border: 4px solid #764ba2;
+            padding: 3px;
+            background: white;
+            /* Hover Effect #2 -slight scale*/
+            transition: transform 0.3s ease, border-color 0.3s ease;
+        }
+        .profile-card:hover .profile-img{
+            transform: scale(1.02);
+            border-color: #667eea;
+        }
+        /* Name */
+        .profifle-name{
+            margin-top: 1.5rem;
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: #1a1a2e;
+        }
+        /* Bio */
+        .profile-bio{
+            margin-top: 0.5rem;
+            text-align: center;
+            color: #4a5568;
+            line-height: 1.6;
+            font-size: 1rem;
+        }
+        /*Social LInks -Flexbox */
+        .social-links{
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            margin-top: 1.75rem;
+            flex-wrap: wrap;
+        }
+        /* Social Icons/Links */
+        .social-link{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.2rem;
+            /* Hover Effect #3- Social icons */
+            transition: background 0.25s ease, color 0.25s ease;
+            .social-link:hover{
+                background: #667eea;
+                color: white;
+                transform: translateY(-3px);
+            }
+            /* Fallback text for links */
+            .social-link span{
+                font-size: 0.9rem;
+            }
+            /* Responsive adjustment */
+            @media (max-width: 400px){
+                .profile-card{
+                    padding: 1.5rem;
+                }
+                .profile-img{
+                    width: 110px;
+                    height: 110px;
+                }
+                .profifle-name{
+                    font-size: 1.6rem;
+                }
+                .social-links{
+                    width: 42px;
+                    height: 42px;
+                    font-size: 1rem;
+                }
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="profile-card">
+     <img src="collins.jpg" alt="Profile picture of collins Abuah" class="profile-img">
+     <h1 class="profifle-name">Collins Abuah</h1>
+     <p class="profile-bio">Frontend Developer passionate about clean UI and great user experiences. Building and learning in public.</p>
+     <div class="social-links">
+      <a href="#" class="social-link" title="GitHub">GH</a>
+      <a href="#" class="social-link" title="LinkedIn">in</a>
+      <a href="#" class="social-link" title="Twitter">X</a>
+      <a href="#" class="social-link" title="Portfolio">Portfolio</a>
+     </div>
+    </div>
+</body>
+</html>
